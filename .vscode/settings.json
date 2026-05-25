@@ -1,0 +1,10 @@
+{
+  "chat.agent.enabled": true,
+  "chat.mcp.access": true,
+  "chat.mcp.discovery.enabled": {
+    "claude-desktop": true,
+    "windsurf": true,
+    "cursor-global": true,
+    "cursor-workspace": true
+  }
+}
